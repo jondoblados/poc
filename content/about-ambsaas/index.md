@@ -31,11 +31,9 @@ Wayne Soo
 
 Wayne Soo is the Founding President of The Alliance Manchester Business School Alumni Association of Singapore (AMBSAAS) in 2003\. After serving 3 terms as Honorary President, Wayne has been the Emeritus President of AMBSAAS since 2020\.
 
-Professionally, Wayne has more than 25 years of auditing, financial and management consultancy experience initially with **Ernst & Young** (both in Malaysia and Singapore) before establishing his own firm in 2004, **Fiducia LLP**.
+Professionally, Wayne has more than 30 years of auditing, financial and management consultancy experience initially with **Ernst & Young** (both in Malaysia and Singapore) before establishing his own firm in 2004, **Fiducia LLP**.
 
-According to the Singapore Business Review, the firm is the 23rd largest accounting firm in Singapore as at December 2019 with over 60 professionals. In January 2020, Fiducia LLP became a full member of **Integra International**, a top 15 network of professional firms.
-
-In his free time, Wayne provides mentorship to start-ups and students of the AMBS MBA programme.
+According to the Singapore Business Review, the firm is the 23rd largest accounting firm in Singapore as at December 2019 with over 60 professionals. In January 2020, Fiducia LLP became a full member of **Integra International**, a top 10 network of professional firms.
 
 ### **Meet the Council Members**
 
